@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "title": "NomadFuse — Tools for digital nomads",
+    "description": "A calm hub for the tools digital nomads use every day: live exchange rates, storage, mail routing, VPN and more."
+  },
+  "brand": {
+    "name": "NomadFuse",
+    "tagline": "One hub for life on the move"
+  },
+  "nav": {
+    "home": "Home",
+    "toggleTheme": "Toggle theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System",
+    "language": "Language",
+    "selectLanguage": "Select language"
+  },
+  "home": {
+    "heading": "Your nomad toolkit",
+    "subheading": "Everything you need to live and work across borders, in one place."
+  },
+  "tools": {
+    "exchangeRates": {
+      "label": "Exchange Rates",
+      "description": "Live currency conversion with official & parallel rates"
+    },
+    "storage": {
+      "label": "Storage",
+      "description": "Keep your documents and files within reach"
+    },
+    "mailRouting": {
+      "label": "Mail Routing",
+      "description": "A stable address that follows you anywhere"
+    },
+    "vpn": {
+      "label": "VPN (Tailscale)",
+      "description": "Secure access to your devices from any network"
+    },
+    "shopping": {
+      "label": "Cross-Border Shopping",
+      "description": "Buy from anywhere and ship it to you"
+    },
+    "about": {
+      "label": "About Us",
+      "description": "What NomadFuse is and where it's headed"
+    }
+  },
+  "comingSoon": {
+    "badge": "Coming soon",
+    "title": "{tool} is on the way",
+    "body": "We're still building this one. Check back soon — or head back to explore the tools that are ready today.",
+    "backHome": "Back to home"
+  },
+  "about": {
+    "title": "About NomadFuse",
+    "lead": "NomadFuse is a calm, single home for the practical tools that make a location-independent life easier.",
+    "body": "Instead of juggling a dozen tabs and apps, you get one launcher for money, mail, storage, connectivity and shopping across borders. We're starting small and shipping the tools nomads ask for most. This is an early build — the launcher and live exchange rates are ready today, with more on the way.",
+    "backHome": "Back to home"
+  },
+  "exchange": {
+    "title": "Exchange Rates",
+    "subtitle": "Convert at today's rates, official or parallel.",
+    "lastUpdated": "Last updated {date} at {time}",
+    "refresh": "Refresh rates",
+    "refreshing": "Refreshing…",
+    "amountLabel": "Amount",
+    "baseLabel": "From",
+    "changeBase": "Change base currency",
+    "rateLine": "1 {base} = {rate} {code}",
+    "inverseRateLine": "1 {code} = {rate} {base}",
+    "tabs": {
+      "official": "Official",
+      "parallel": "Parallel"
+    },
+    "premium": "{value} vs. official",
+    "noParallel": "No parallel rate",
+    "addCurrency": "Add currency",
+    "addCurrencyTitle": "Add a currency",
+    "remove": "Remove {code}",
+    "manage": "Manage currencies",
+    "allAdded": "Every available currency is already shown.",
+    "sourceTitle": "About these rates",
+    "sourceTooltip": "Rates are USD-based and refreshed about once an hour. Cross-rates between two non-USD currencies are calculated through USD.",
+    "parallelTooltip": "Parallel (\"blue\" / street) rates reflect the unofficial market value used in countries with currency controls. They can differ sharply from the official rate.",
+    "errorTitle": "Couldn't load rates",
+    "errorBody": "The exchange rate service didn't respond. Please try again in a moment.",
+    "retry": "Try again",
+    "baseSrLabel": "Base currency selector"
+  }
+}

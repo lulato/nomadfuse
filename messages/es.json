@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "title": "NomadFuse — Herramientas para nómadas digitales",
+    "description": "Un centro tranquilo para las herramientas que los nómadas digitales usan a diario: tipos de cambio en vivo, almacenamiento, correo, VPN y más."
+  },
+  "brand": {
+    "name": "NomadFuse",
+    "tagline": "Un solo centro para la vida en movimiento"
+  },
+  "nav": {
+    "home": "Inicio",
+    "toggleTheme": "Cambiar tema",
+    "light": "Claro",
+    "dark": "Oscuro",
+    "system": "Sistema",
+    "language": "Idioma",
+    "selectLanguage": "Seleccionar idioma"
+  },
+  "home": {
+    "heading": "Tu kit nómada",
+    "subheading": "Todo lo que necesitas para vivir y trabajar entre fronteras, en un solo lugar."
+  },
+  "tools": {
+    "exchangeRates": {
+      "label": "Tipos de cambio",
+      "description": "Conversión de divisas en vivo con tasas oficiales y paralelas"
+    },
+    "storage": {
+      "label": "Almacenamiento",
+      "description": "Ten tus documentos y archivos siempre a mano"
+    },
+    "mailRouting": {
+      "label": "Gestión de correo",
+      "description": "Una dirección estable que te sigue a donde vayas"
+    },
+    "vpn": {
+      "label": "VPN (Tailscale)",
+      "description": "Acceso seguro a tus dispositivos desde cualquier red"
+    },
+    "shopping": {
+      "label": "Compras internacionales",
+      "description": "Compra desde cualquier lugar y recíbelo donde estés"
+    },
+    "about": {
+      "label": "Sobre nosotros",
+      "description": "Qué es NomadFuse y hacia dónde va"
+    }
+  },
+  "comingSoon": {
+    "badge": "Próximamente",
+    "title": "{tool} está en camino",
+    "body": "Todavía estamos construyendo esta herramienta. Vuelve pronto, o regresa para explorar las que ya están listas.",
+    "backHome": "Volver al inicio"
+  },
+  "about": {
+    "title": "Sobre NomadFuse",
+    "lead": "NomadFuse es un hogar único y tranquilo para las herramientas prácticas que hacen más fácil una vida sin ataduras geográficas.",
+    "body": "En lugar de hacer malabares con mil pestañas y apps, tienes un solo lanzador para dinero, correo, almacenamiento, conectividad y compras entre fronteras. Empezamos pequeño y lanzamos las herramientas que los nómadas más piden. Esta es una versión inicial: el lanzador y los tipos de cambio en vivo ya están listos, y vienen más en camino.",
+    "backHome": "Volver al inicio"
+  },
+  "exchange": {
+    "title": "Tipos de cambio",
+    "subtitle": "Convierte a las tasas de hoy, oficial o paralela.",
+    "lastUpdated": "Actualizado el {date} a las {time}",
+    "refresh": "Actualizar tasas",
+    "refreshing": "Actualizando…",
+    "amountLabel": "Monto",
+    "baseLabel": "Desde",
+    "changeBase": "Cambiar moneda base",
+    "rateLine": "1 {base} = {rate} {code}",
+    "inverseRateLine": "1 {code} = {rate} {base}",
+    "tabs": {
+      "official": "Oficial",
+      "parallel": "Paralela"
+    },
+    "premium": "{value} vs. oficial",
+    "noParallel": "Sin tasa paralela",
+    "addCurrency": "Agregar moneda",
+    "addCurrencyTitle": "Agregar una moneda",
+    "remove": "Quitar {code}",
+    "manage": "Gestionar monedas",
+    "allAdded": "Ya se muestran todas las monedas disponibles.",
+    "sourceTitle": "Sobre estas tasas",
+    "sourceTooltip": "Las tasas se basan en el USD y se actualizan aproximadamente cada hora. Las conversiones entre dos monedas distintas al USD se calculan a través del USD.",
+    "parallelTooltip": "Las tasas paralelas (\"blue\" / informales) reflejan el valor del mercado no oficial que se usa en países con controles cambiarios. Pueden diferir mucho de la tasa oficial.",
+    "errorTitle": "No se pudieron cargar las tasas",
+    "errorBody": "El servicio de tipos de cambio no respondió. Inténtalo de nuevo en un momento.",
+    "retry": "Reintentar",
+    "baseSrLabel": "Selector de moneda base"
+  }
+}
